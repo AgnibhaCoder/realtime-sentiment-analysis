@@ -12,10 +12,13 @@ __pycache__/
 # Virtual Environments
 # ===============================
 venv/
+<<<<<<< HEAD
 .env
 .venv/
 !.env.example
-# ===============================
+=======
+
+
 # IDE / Editor
 # ===============================
 .vscode/
