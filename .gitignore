@@ -1,0 +1,74 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# ===============================
+# Virtual Environments
+# ===============================
+venv/
+.env
+.venv/
+!.env.example
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# ===============================
+# Data (raw / processed)
+# ===============================
+data/*.csv
+data/*.tsv
+data/*.json
+data/*.parquet
+data/*.txt
+
+# Keep folder structure
+!data/README.md
+
+
+# ===============================
+# Model Artifacts
+# ===============================
+models/*.keras
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.joblib
+models/*.pkl
+
+# Keep folder structure
+!models/README.md
+
+
+# ===============================
+# Logs & Outputs
+# ===============================
+logs/
+*.log
+outputs/
+results/
+
+# ===============================
+# OS
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Docker
+# ===============================
+*.tar
+
+#tests
+test.py
